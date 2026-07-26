@@ -1,5 +1,9 @@
 # Multi-PDFs ChatApp AI Agent 🤖
+<p align="center">
+  <img src="MultiPDF_ChatApp_Flow_Infographic.png" alt="Project Architecture" width="1000">
+</p>
 
+[![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![LangChain](https://img.shields.io/badge/Langchain-⚡-blue?style=for-the-badge)](https://langchain.com/)
