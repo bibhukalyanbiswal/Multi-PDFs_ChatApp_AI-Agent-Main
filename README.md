@@ -159,7 +159,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## 🤝 Support & Acknowledgements
 
-* Core application created by [@gurpreetkaurjethra](https://github.com/gurpreetkaurjethra).
 * Maintained and updated by [Bibhukalyan Biswal](https://github.com/bibhukalyanbiswal).
 * Special thanks to the Google Generative AI and LangChain communities.
 
